@@ -1,4 +1,4 @@
-# 📊 Unemployment Analysis Using Python
+# Unemployment Analysis Using Python
 
 **Horizon TechX Data Science Internship**
 
@@ -8,7 +8,7 @@ analysis, and data-driven insights and recommendations.
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 Unemployment is one of the most closely watched economic indicators,
 shaping decisions for governments, businesses, and economic planners
@@ -17,7 +17,7 @@ unemployment dataset, cleans it, explores it visually, studies the
 impact of COVID-19, and reports its findings — without assuming any
 fixed column names or a specific dataset.
 
-## ❓ Problem Statement
+##  Problem Statement
 
 Unemployment can shift sharply during economic shocks and vary widely
 between regions, but these patterns are hard to see in raw spreadsheet
@@ -25,7 +25,7 @@ form. This project answers: how has unemployment changed over time
 (especially around COVID-19), which regions are consistently better or
 worse off, and what recommendations follow from the data?
 
-## 🎯 Objectives
+##  Objectives
 
 - Understand the dataset's structure and quality.
 - Clean the dataset (duplicates, missing values, inconsistent formatting).
@@ -35,7 +35,7 @@ worse off, and what recommendations follow from the data?
 - Discover meaningful trends and correlations.
 - Generate data-driven insights and practical recommendations.
 
-## 📊 Dataset Description
+##  Dataset Description
 
 The notebook and script **never hardcode a filename or column names**.
 On startup, they search `dataset/` for any CSV, Excel, or TSV file, and
@@ -58,7 +58,7 @@ re-run without any code changes.
 - **Language:** Python 3.11+
 - **Environment:** Jupyter Notebook
 
-## 📚 Python Libraries
+##  Python Libraries
 
 | Library | Purpose |
 |---|---|
@@ -70,7 +70,7 @@ re-run without any code changes.
 | `jupyter` | Running the notebook |
 | `openpyxl` | Reading `.xlsx` Excel files, if provided |
 
-## 🔄 Project Workflow
+##  Project Workflow
 
 ```
 Locate & Load Dataset → Dataset Overview → Automatic Column Detection
@@ -79,7 +79,7 @@ Locate & Load Dataset → Dataset Overview → Automatic Column Detection
    → Automatic Summary Report
 ```
 
-## 🧹 Data Cleaning
+##  Data Cleaning
 
 - Trims whitespace from column names and text values.
 - Removes duplicate rows.
@@ -96,7 +96,7 @@ Histogram, Boxplot, Correlation Heatmap, Time Trend Line Chart, Region
 Any chart that needs a column the dataset doesn't have is skipped with a
 clear message — never faked.
 
-## 💡 Insights & Recommendations
+##  Insights & Recommendations
 
 The notebook generates **17 key insights** computed directly from the
 loaded dataset (never invented numbers) and **11 business/policy
@@ -104,7 +104,7 @@ recommendations** spanning government, industry, education, and
 regional planning. See `outputs/summary_report.txt` or **Sections 11–12**
 of the notebook for the full list.
 
-## 📁 Folder Structure
+##  Folder Structure
 
 ```
 HorizonTechX_Unemployment_Analysis/
@@ -142,7 +142,7 @@ source venv/bin/activate      # on Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-## ▶️ How to Run
+## How to Run
 
 **Option A — Notebook (recommended):**
 ```bash
@@ -157,7 +157,7 @@ python src/unemployment_analysis.py
 
 Both regenerate every chart and the summary report in `outputs/`.
 
-## 📈 Project Output
+##  Project Output
 
 On the sample dataset: average unemployment rate of **10.88%** (median
 9.98%), ranging from 3.36% to 35.31%; a sharp rise from **8.49%**
@@ -165,7 +165,7 @@ On the sample dataset: average unemployment rate of **10.88%** (median
 to **11.12%** (Post-COVID); Tamil Nadu highest at 15.42%, Kerala lowest
 at 7.10%.
 
-## ✅ Conclusion
+##  Conclusion
 
 This project delivers a complete, resilient unemployment-analysis
 pipeline that adapts to whatever real dataset is dropped into it —
@@ -173,7 +173,7 @@ cleaning, visualizing, and reporting on unemployment trends, regional
 disparities, and the COVID-19 shock, without ever assuming a fixed
 schema or inventing findings the data doesn't support.
 
-## 🚀 Future Scope
+##  Future Scope
 
 - Interactive dashboards (Plotly Dash / Streamlit).
 - Publish to Power BI for wider organizational access.
@@ -181,8 +181,10 @@ schema or inventing findings the data doesn't support.
 - Real-time data feed integration.
 - Automated, recurring government/organizational reporting.
 
-## 👤 Author
+##  Author
 
 **Divyam Parashar**
+
 Bachelor of Technology, Computer Science & Engineering (Data Science)
+
 Horizon TechX Data Science Internship
