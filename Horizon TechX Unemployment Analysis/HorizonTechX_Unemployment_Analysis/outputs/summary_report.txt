@@ -1,0 +1,64 @@
+Unemployment Analysis Using Python (HorizonTechX Data Science Internship)
+=========================================================================
+
+Author: Divyam Parashar (Bachelor of Technology, Computer Science & Engineering (Data Science))
+Report generated: 2026-08-12
+
+DATASET OVERVIEW
+----------------------------------------
+Shape: 720 rows x 7 columns
+Columns: Region, Date, Frequency, Estimated Unemployment Rate (%), Estimated Employed, Estimated Labour Participation Rate (%), Area
+Missing values (after cleaning): 0
+Duplicate rows (after cleaning): 0
+
+KEY STATISTICS (Unemployment Column)
+----------------------------------------
+Mean: 10.88
+Median: 9.98
+Mode: 10.06
+Standard Deviation: 4.82
+Minimum: 3.36
+Maximum: 35.31
+Variance: 23.23
+Q1 (25th percentile): 7.56
+Q3 (75th percentile): 12.73
+Skewness: 1.66
+Kurtosis: 3.78
+
+KEY INSIGHTS
+----------------------------------------
+1. The average Estimated Unemployment Rate (%) across all records is 10.88%, with a median of 9.98%.
+2. Estimated Unemployment Rate (%) ranges from a minimum of 3.36% to a maximum of 35.31% in this dataset.
+3. The standard deviation of Estimated Unemployment Rate (%) is 4.82, showing how much values typically vary from the average.
+4. The distribution of Estimated Unemployment Rate (%) is right-skewed (a few unusually high values) (skewness = 1.66).
+5. Tamil Nadu has the highest average Estimated Unemployment Rate (%), at 15.42%.
+6. Kerala has the lowest average Estimated Unemployment Rate (%), at 7.10%.
+7. The gap between the highest and lowest region's average Estimated Unemployment Rate (%) is 8.32 percentage points.
+8. The dataset covers 12 distinct regions/states.
+9. Average Estimated Unemployment Rate (%) during Pre-COVID was 8.49%.
+10. Average Estimated Unemployment Rate (%) during COVID was 18.50%.
+11. Average Estimated Unemployment Rate (%) during Post-COVID was 11.12%.
+12. Estimated Unemployment Rate (%) increased by 10.02 percentage points from Pre-COVID to the COVID period.
+13. Estimated Unemployment Rate (%) declined by 7.38 percentage points from COVID to Post-COVID, indicating a degree of recovery.
+14. The dataset spans from January 2019 to June 2021.
+15. Among the numeric columns, 'Estimated Employed' has the strongest correlation with Estimated Unemployment Rate (%) (r = -0.66).
+16. 35 record(s) fall outside the typical (IQR-based) range of -0.20% to 20.49%, worth double-checking as potential outliers.
+17. The cleaned dataset contains 720 rows and 7 columns.
+
+RECOMMENDATIONS
+----------------------------------------
+1. Government: Expand targeted skill-development programs in regions showing persistently high unemployment.
+2. Government: Strengthen employment guarantee and public-works programs during economic shocks.
+3. Regional Planning: Direct infrastructure and industrial investment toward the lowest-performing regions.
+4. Industrial Development: Incentivize labor-intensive industries to set up in high-unemployment regions.
+5. Private Sector: Encourage flexible and remote work arrangements to absorb labor supply shocks.
+6. Education: Align vocational and higher-education curricula with employer skill demands.
+7. Startups: Provide seed funding and incubation support in high-unemployment regions.
+8. Women Employment: Introduce childcare support and flexible-hours programs.
+9. Youth Employment: Expand apprenticeship and internship pipelines.
+10. Economic Planning: Build an early-warning dashboard tracking unemployment trends monthly.
+11. Data Infrastructure: Invest in more frequent, granular unemployment data collection.
+
+CONCLUSION
+----------------------------------------
+This automated analysis cleaned the dataset, explored its structure, and - where the necessary columns were present - examined regional differences and the impact of COVID-19 on unemployment. The insights and recommendations above are a starting point for deeper investigation, not a final policy determination.
